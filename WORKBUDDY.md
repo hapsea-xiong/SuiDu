@@ -28,7 +28,7 @@
 
 续签已有应用时优先复用原工程，跳到第 3 步。首次安装按以下步骤进行。
 
-- [公开仓库](https://github.com/yanghongjie11/SuiDu) · [版本记录](https://github.com/yanghongjie11/SuiDu/releases/tag/v1.9.1) · [直接下载 v1.9.1 源码 ZIP](https://github.com/yanghongjie11/SuiDu/archive/refs/tags/v1.9.1.zip)
+- [公开仓库](https://github.com/hapsea-xiong/SuiDu) · [版本记录](https://github.com/hapsea-xiong/SuiDu/releases/tag/v1.9.1) · [直接下载 v1.9.1 源码 ZIP](https://github.com/hapsea-xiong/SuiDu/archive/refs/tags/v1.9.1.zip)
 - 下载后解压到用户容易找到的独立目录，例如「文稿/SuiDu-1.9.1」。若目录已存在，先确认是否是此前安装使用的工程。不要覆盖它。无需 GitHub 登录、第三方签名服务或 IPA。
 - 若使用 Git，请只获取上述公开仓库的 `v1.9.1` 标签，并用 `git rev-parse HEAD` 核对提交 `637270bd8b63daa6bfcaf33e7cc71c3d950a054d`。若使用 GitHub ZIP，可用 `unzip -z` 查看归档注释中的提交号。提交号不符时暂停并说明。
 - 确认同一目录下有 `Prompt.xcodeproj`、`Prompt.swift`、`Camera.swift`、`Match.swift`、`Info.plist` 和 `Assets.xcassets`。本版无第三方依赖。打开 `Prompt.xcodeproj`，保留整个文件夹供日后续签。
@@ -76,7 +76,7 @@
 | No profiles、签名失败或达到免费限额 | 检查网络、自动签名、真机选择和 Apple 的具体提示。遇到限额按提示等待，不反复创建标识 |
 | 找不到按钮、无操作权限或构建失败 | 告诉用户卡在哪一步，只展示脱敏后的第一条相关错误，并给出下一步操作。无需发送整份日志 |
 
-更多说明见 [中文安装教程](https://github.com/yanghongjie11/SuiDu/blob/v1.9.1/INSTALL.md) 和 [常见问题](https://github.com/yanghongjie11/SuiDu/blob/v1.9.1/FAQ.md)。
+更多说明见 [中文安装教程](https://github.com/hapsea-xiong/SuiDu/blob/v1.9.1/INSTALL.md) 和 [常见问题](https://github.com/hapsea-xiong/SuiDu/blob/v1.9.1/FAQ.md)。
 
 ## 最后交付给用户
 
